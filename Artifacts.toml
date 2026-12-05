@@ -1,747 +1,747 @@
 [[z3]]
 arch = "aarch64"
-git-tree-sha1 = "34e27d0d90b92378217a5c3f5c7bf1f45bb8e7e2"
+git-tree-sha1 = "2009c3420505ff3c24eaada723e15f7ae98b3cf2"
 julia_version = "1.10.0"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "c30795315f70aaaac99bdd3a75a795a2e6ba0602765370785fa417373b951d02"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
+    sha256 = "65c8755aa4867e9cd020cae38dd5c1c28a7fc78b5150c6e8e1c93d35b6ce3924"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "aarch64"
-git-tree-sha1 = "002586f1af7b2143766f918b4d087e2278d81f6e"
+git-tree-sha1 = "edc4334bdaca547e2fbaded8d27478c5ac400d13"
 julia_version = "1.11.1"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "61e5b7b721de88cf5f8d7162128c8cc72030f26558830b1e23de34838e3cc1bf"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
+    sha256 = "ca3ba4514a2ab7ca54ff5d62e35a5153694931a000f91b14cf090085e09ec417"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "aarch64"
-git-tree-sha1 = "681fe1e793908eb402a7656a4ee6a85aad10e86d"
+git-tree-sha1 = "4a6e2b6b486c2a0811b2c934913e848a1d50b6ff"
 julia_version = "1.12.0"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "a876d1083a9de5140ede481725ac119b338123e810852d3f4c2deb53544648bc"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
+    sha256 = "bddd5c1b5d4341233bfd7e0fc6141a2800d33aa52fb6495289b96b7a65212b3c"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "aarch64"
-git-tree-sha1 = "b68ee5e190573cd75299e178280d4a0c49fbbe78"
+git-tree-sha1 = "e9a9286ee9cd62afa6ceb9e2dca2243f2d19be8a"
 julia_version = "1.13.0"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "711a8573b2ba4a28efdb872966de955c3a8b9106947c2ed411bf2ae1054f6b95"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-apple-darwin-julia_version+1.13.0.tar.gz"
+    sha256 = "6f28c53ad907dc6cecaddd56b9280b0f6c711d1b026b23f1d84810fbeaadbe2a"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-apple-darwin-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "aarch64"
-git-tree-sha1 = "6d5463a843c02dd23d9ec383de4e0fa6cc397d1e"
+git-tree-sha1 = "b6e191099f844906b9af0d1b1a740b29547de4a5"
 julia_version = "1.14.0"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "f9cd248aeb4e924f4bf1d8408ce55e9397ac48d8742410f8470c93cf3854126c"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-apple-darwin-julia_version+1.14.0.tar.gz"
+    sha256 = "21096245418dad164301389df5f1d8bda4cbb2ccd853fcaec64bca0ab2b4330c"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-apple-darwin-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "aarch64"
-git-tree-sha1 = "960bff9342e83070f77595a6ac48549f27aac1ec"
+git-tree-sha1 = "b598e32c63d1b15da071077744ea33da32842b77"
 julia_version = "1.15.0"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "0b4c9607964f626610690836e42332d39648555dbaf3d2366c6ffec2e4e3008e"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-apple-darwin-julia_version+1.15.0.tar.gz"
+    sha256 = "962c60458c865031f7825795eaf4c4fa3ebdf125a01f02ef60c115c2abf82c07"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-apple-darwin-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "13880af7fd9d9d8dc5ff90154b8dd83e3e7116d4"
+git-tree-sha1 = "f98e018c9340f1990b8b40ec14afe0a4d2bd1325"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "c1ac804f706eecbf5b24f654dd502da0ff5c77d2bd5ec24842dc37852269e9b4"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "6c227962a2fd3c5266a2b6e07fab6206d2576ada92ec98ba1b06436f60fc7485"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3dddb850b7b623ee034e75ac96ab899a266b755c"
+git-tree-sha1 = "51d30d4a1bff8bafb159965e13f4bc2c54e3b3a0"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "d5d8609f1b0650a34e695b1d5c94468efc6291ac2b6bd5ac9e9cf46b2947a6b5"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "367b7bda385889f16ece8552d225e7817f709c25538063a8f72c610d43fa0f03"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "52ad1f0f250ddd5e56a00cedd2baed8bace83a92"
+git-tree-sha1 = "a07007ca204b4f13ed6624e305518fa3f81a54f4"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "d4bdf7acdf4e7af83d0006dc51ac49b838d67d8f663df9ae97e65474afce0d13"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "a95346c34eabc0ec5463d3c727483c3d7cbb4a1881fc7d320fc3f024a30bf69b"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "03d00b1f18d0bc29a8f055364e7f80b87efb0cbd"
+git-tree-sha1 = "f52bb105fdc736e8bf54e4157f37e4592f515c61"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "432241b6d8f52a8932001e58ec1e5308c0e94069912346de07bc553ada4ee2cd"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "299c1e101a9a63efa9359390a6ded8f316a0f1f65fc2972fdbac2e6c1638c0ed"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e9c618a93df5ce591303cb636b60746ab9472cf9"
+git-tree-sha1 = "b9a5fee63b663955f6aa833cffd25c7cdb37389f"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "bc0c3285a76c8642dceca4aa4c4b5a2e6885993a2ed19144ba1ab3348f02ba79"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "ad75851b2399a8392d0deacec2eb2a78c5687d92e3cd43dff8c0d08ae9527bbd"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "faa63ceca732015ce872298b4c62c09167b6054a"
+git-tree-sha1 = "9e119a8d8beba10fdd9b7531321e72822beb94bf"
 julia_version = "1.15.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "32c12a4828e2efb5b586987ffbd347e98fd9f2a871de316345ead3306bd90158"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "bf09c0c16183c2c02d743f52a3a9fa887c77242f92fbc2060fe492690e2f5594"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9ebd4529c8d4edb77966fe05dda8af4828f67730"
+git-tree-sha1 = "e3a4c13d97d91602c1caed9ccf5607887dbb0b06"
 julia_version = "1.10.0"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "1883a24888ebdba220bd75ab44e51cc6be64c39b7aac07462beebf60a328b8d8"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "fd9130c9fe90b332f345d91324de6f244b33a69381c803950f8a9d20a240bcd6"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0647e0f80b6301af84989a62517b2bd493a54543"
+git-tree-sha1 = "e63cc5751fa35e530e20c05f11763bcc23061d41"
 julia_version = "1.11.1"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "5757bc18a525452aafe8cd860b62ced58b3ca442986f5aa8ded6bc432197171d"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "990431c4628c10520eb74cda1760601ad1640d830233fa7d9820704126d9e3e7"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "791177aa90fd65e37ca42ac5f46c408c5d373daf"
+git-tree-sha1 = "debe4eff9090a8adaa5d9426c620d6896f3bcde8"
 julia_version = "1.12.0"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "386c3bd874fa7742a3ba1a5d3a43e3d848d6c6564d9d873ebda099e349575566"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "12364f3129470f759ac989bf28a0daaa3b79193297e6981cef8ae33b0562fd13"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "23618724cf1af1a8465cee628ee94374bb0007d1"
+git-tree-sha1 = "65f44e8ce2ea7f93743d2fefa93614c50a98025b"
 julia_version = "1.13.0"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "66d391214a65970163226b8e97924e9005ae6bbb10bee4ed6458df1ce330f1dd"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "e8e47503d02374355a1d51935e77fa74423a761eaa978c5b1b070ea14951f134"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7db20b02dc6d23d8128c8ffa74b29f4190874d71"
+git-tree-sha1 = "07ded9e9b71862208f74ff2adc359269b19ef5f4"
 julia_version = "1.14.0"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "f26cf680bebdbad7b1663a0c2c0b5caec171dd39deea4f81276720ff0f01ef6a"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "97af13d39ff5d7f4da8863b6b3a41832053d6c4713bef244d41b89bf404ecab1"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "27b9bb47f299970a5eda35ecff1e6d04282127e1"
+git-tree-sha1 = "984416555afa0f2a10725800fa2800476074d20b"
 julia_version = "1.15.0"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "1c5adc016054f617cd594ff7a255684ef68d1fc3e4356836eb3d342653938c1b"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-linux-musl-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "3c4f3748494f25e614cf5ca929f9c973d1c834593816469d0f59697f9cba8314"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-linux-musl-cxx11-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "aarch64"
-git-tree-sha1 = "91291ecb0e9bcb80dd56cf2f82f9d1d50e9c824c"
+git-tree-sha1 = "feeb4c1b49dd61acd5ef19da7f71d2d0b0b92773"
 julia_version = "1.12.0"
 os = "freebsd"
 
     [[z3.download]]
-    sha256 = "fc0286525f4e170d37c0c3f98d31083f393e30a7dc12af5b8c4e24088da7d6d0"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-unknown-freebsd-julia_version+1.12.0.tar.gz"
+    sha256 = "41f9cda8dea6c1b4323d91c034e074284428b01ccb013b01b4a534b051bcde44"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-unknown-freebsd-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "aarch64"
-git-tree-sha1 = "5b32cc6e9770b8b3d27d4db9dfc54392cffc1a9c"
+git-tree-sha1 = "f53740b2689d7c7d98993af8489128000a327cb2"
 julia_version = "1.13.0"
 os = "freebsd"
 
     [[z3.download]]
-    sha256 = "828a35469eb7aec5e87272fe0debb4538e73859932433f9f29cfa6455e1c120a"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-unknown-freebsd-julia_version+1.13.0.tar.gz"
+    sha256 = "48915c5da9f797826fd860ff64521af049ff99d08aaa54fbce04f319f308a4fc"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-unknown-freebsd-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "aarch64"
-git-tree-sha1 = "68a3d11027f9e2ce388819b3a57d7482af79487e"
+git-tree-sha1 = "0300019370ea594ef73ce65734b4fd368ab94f89"
 julia_version = "1.14.0"
 os = "freebsd"
 
     [[z3.download]]
-    sha256 = "204a3415a49d8c8b59fe91beb8a7ab9e8126d5d8529ddb67524627067492da10"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-unknown-freebsd-julia_version+1.14.0.tar.gz"
+    sha256 = "30178c51c7b038a43b1c1d9cca2a72d8d18a098d94282dc0f65c37f6632b8da8"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-unknown-freebsd-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "aarch64"
-git-tree-sha1 = "9297ea16bed33ead41d3f7d62f2f28f571e9356e"
+git-tree-sha1 = "b163f0028824cc872c6633b6bff1877d1d4d3c16"
 julia_version = "1.15.0"
 os = "freebsd"
 
     [[z3.download]]
-    sha256 = "526df9a9589472c1783f3ee167d782eae1938030933862f82c0683e56ee93f9c"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.aarch64-unknown-freebsd-julia_version+1.15.0.tar.gz"
+    sha256 = "80ae28326fd82d935539d1f46b57ad3a1644ac9da34deea8a868fe44583b7a04"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.aarch64-unknown-freebsd-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a67e1e5f538a827ff845672a1b372ef91d354707"
+git-tree-sha1 = "38e0ad743320827d3a0b1f52aaee9a0d6f9d8a78"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "89b26de47d899240cd1202071b09ec9d862b75ddaedbacd8202fa036bbaf5fa4"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "fafb1eed1eec6d0a4e87742729bdf66aad73472aba7667d3ab0d22bc60a72392"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fcda6308e42f8c25434dd9b20e1ab95bf42827ab"
+git-tree-sha1 = "a93e1267def72ab46e7098566ad7e7de5c92a45c"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "bb5691b23c965f2f9a2577a9a5f1edc5318e8dbd82159b7c8efd486b55b44683"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "c73539f784933258661961c8294cf1104bf556d9d29f02cbbcb771c3322b8690"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e8c0755735281cfd2fcb6d8a00eddb46bad1dc1b"
+git-tree-sha1 = "d1ef4565080caa0068a6fc1a0023586250eb183e"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "ae9ecf2cc2cbfa16b1d3c2fe7fb696c65f701af8e2e921f262baf74f93383bb1"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "10f96c98969e230c4abae7e84c67ff813d9ee0fa676bf5a7dd170c83aa9f83af"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "138f249bf7fda7b3071c68e0896d4fc0880cec6b"
+git-tree-sha1 = "178423c9be7b8b271e4167a385ccca3e5eb3151e"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "e73882fff4df4099ec286277f20b4ff0a983f499a1d29614f9490638420c9191"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "4af27532e2744596e5273f1c426703918b0721ee0c81064ca8e017968f0397ac"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "21fdefda4f048fc2886c792b77dd39d2a03e7bcb"
+git-tree-sha1 = "61c29107e0552de4939ef91ccf5cf5783770f016"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "ff470ba0cfab1b8be6136b3ba09b05f1a755176e946299563f53eac3b0a2054e"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "e8169a5c18a0a1db767c3b2a4cc3d958a09fa51bee86f8af6bb48828e500a46a"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "cd00b97c05e3d2cef1ddcfbc7e0cd1191b8a095c"
+git-tree-sha1 = "181baf6ec7c25df2d79ed1e95593decace671aec"
 julia_version = "1.15.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "6d0458692f7bd4706fba6f3756b827614ff0bd80d7223acf47f1635ebc54c5a0"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "0b85f599123e26128ca1f032d60878cace65416ba85ed9e566d49f576f06f889"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d991e6d64e5542894bb897987bb775ce829e92a6"
+git-tree-sha1 = "8458d67abbd3c709cd27e39e44db7029e7ac57d6"
 julia_version = "1.10.0"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "2c9b0c3a8d40a1ceaafa1f226ce51d722dddfd2425bd37c9cfec1b6ea16d1045"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-w64-mingw32-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "9a4f23529afd77e6754ffdf75624f80198dd5b9718b1cbc862c28c1f77e029b9"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-w64-mingw32-cxx11-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3ed74d6cc136b6198f975844184f90fb0f0c5f0d"
+git-tree-sha1 = "017c5d4daba43e49970d8abb4f94b656fa1f1cac"
 julia_version = "1.11.1"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "d405b2d09e6be6bbe74691407b99ac5355c62f6c805c51b725007a5d805ae90a"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-w64-mingw32-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "6b78bfb996489f2972ea39ccf7ff5c49a2cd2f9a6e4133412433c21e32f98abe"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-w64-mingw32-cxx11-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1e2366d763c5a49e8531c08476cba7a1638a0990"
+git-tree-sha1 = "dc2e81e3e8b53439b4d0f26878b730f61516a98e"
 julia_version = "1.12.0"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "b5554785674faf397fc75a7df939f117f0770942d9bc7413b3db6c5b4eecc171"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "aba8573d3a26c2e8ddf057a39a68f1ae89208452bdb05b08bef87520c9119da6"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5dea819ab08a0aae9c138ae34eb4865d9012fe7c"
+git-tree-sha1 = "ac79cfcc0c9717e7d3e8b5ee8a8605462c5adb1d"
 julia_version = "1.13.0"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "a5303a89cce979e77b432c9315fae6a928d4037580cc67912ebe19d5d7fe10f8"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-w64-mingw32-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "b3d66b198d1a593fa21e12db8fcfb1e9105963332288eece8cbf633a2f7c28f3"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-w64-mingw32-cxx11-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b21b9c602dc4aecb316b190fd3bb2ac1e0d068f1"
+git-tree-sha1 = "7c4e5ecebc1f9861c1b9c9b911435faeefa2f390"
 julia_version = "1.14.0"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "034821d8c1cca7dc6bc8ad1e85ea435bffaafc7602035f2c23d4cefbb7179761"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-w64-mingw32-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "f3d399a85213a5d38321373d57d5f04e1034a1e101b8ed885b8430294bf698e6"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-w64-mingw32-cxx11-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "48619462bf1c3743ba810808f076803360dbef93"
+git-tree-sha1 = "b9403cec880ba336e67a9f2df665ef37a6623b62"
 julia_version = "1.15.0"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "161bbe0d61b544d5c741f136266df08ebc1d78279f3239f4db06d38faddc16f2"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.i686-w64-mingw32-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "b58d867c2006fbe79c3fb12e559eea1fc34416600aaef116faf92b24518221f7"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.i686-w64-mingw32-cxx11-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "924a39ba2487d6a88f4d793aab62c4a5e3187902"
+git-tree-sha1 = "c3742b633b6e85112c31dd748c15349f6d874118"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "b2497bd1dcc56ea794cc568ddf8baf9ee7451d6f27001dd16d64709c8374900d"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "1579c7ec34b249481e8a64f84e770cbd10f0e245ffef302b1aa935cdd25e8cc0"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "211f96657d8b94d28797c8fd2ab618c7b2c8f7c8"
+git-tree-sha1 = "9065aa9c5700918240e8fd05eb1ed4cc1779ee94"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "eb80b29f5458570007204b29dd6c9359dcd53d8e5eaaa8a697e3711fe37c5fbb"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "0b4511d33538b4521d58a490c134004968ef011e026d4b27e102d724713b4ec2"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2dd59cd80a2dfd300acbe857f62f49748441524c"
+git-tree-sha1 = "e006408a5163d06e62c258fe408018a7bf76cf9b"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "519e04a24695258a6d3a5f558ad04a658e887dcd5bb83fc144cc458b6a33ab79"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "3fd57f84a0aba917b3b2bf0ba8c5b4749ef727520ae32c953284f2891b572a79"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3622ec8b72c0a594dce1e428869c61929e6a5605"
+git-tree-sha1 = "8861ee0d079dd9e62bd2fec369836c3edeade90b"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "6e6a94beba6ab3f440760523ded80f7d6a12ad7ef4818df2b284dc04673e49a6"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "fb5a01bbd85e121209da721668874aa5533b589c147dab8f0c1e1adfb7a581b4"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "08ebc591ceb8bafca668dc63df0816b7af4e9ba4"
+git-tree-sha1 = "49eb67fa070de23da2f109d4f32994388a7b9849"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "8763f076c8e2a5c062b264cb254b19a678b494405a0d1cf3b0e6d196859e967e"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "4ddcf9a142ea576591017cb94cadcc0334f4797b32e44a8da3e169849412ef2b"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "08401106b97f752efd50f32ecd5e72749fe17d4b"
+git-tree-sha1 = "d41d5a4b4a42ed1702c7ea850d1414c2a76d5464"
 julia_version = "1.15.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "050326b186c63629dc384f2850d408cdb8569a9a5b3edb7346f69eec1dc0d90e"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.powerpc64le-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "332ee40176c24e8583372cdf7aeb49c3cb4732ffff816a339a66b275f8c2d3c6"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "420d710b9313eb0e6506409778c47d54fef05c69"
+git-tree-sha1 = "93e1f14d23cc56cd7daa2b928fc0ee8c34413e63"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "bafd99d6ce2de76e364cc5b7181305a831475a04361c89f320e9bfe5d7ed4b70"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.riscv64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "ba23cf164d422e90a11e34d6293d72adbb7ec00e02463dd4bad7ea9cb5641110"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.riscv64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "abcfa7ee02f9824bc938c424083f2f0162cbe5d9"
+git-tree-sha1 = "a7e4bdb004b5357732b6e4a816a1e7356ab2d30c"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "98e3b1e99f42e7e1866c3521494ebd910dbf64a0de415ee672153b9ff9948f0f"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.riscv64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "1ea4b3e92d4424dae3809abda5f5dd05bcd43f0ca6b6161407179badb342be97"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.riscv64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4e33c8278360ade44f15a9794e958bd89d83802b"
+git-tree-sha1 = "bee3719fb0a6775d11821801ec24f238bf81cbec"
 julia_version = "1.15.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "8be539269bb299d9d4c6c0d3961c71a455e27393d9472296a0186274c54bffd4"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.riscv64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "4a4d92c035be137315c563bc39061cd84c5849fb2ff4b72799931b6ca4a4d25e"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.riscv64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "e205f325aeb48575fb607b7bdfae0bc7672400d4"
+git-tree-sha1 = "522f99afe18be0c169ee54649ab47f9802252312"
 julia_version = "1.10.0"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "6286e13e1b65f9b468f0aa90686fe7ecff48cc6588e9bd47ab024f36bfccb2d3"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
+    sha256 = "95538f48f6acd4d7b94f61d7acefbf91e618fef6463a5fc3d7ec4715f2e1b9b6"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "ca69afd6b1cda4119451b4a2b25e963d6d86e698"
+git-tree-sha1 = "d0cfa8c69888a6e28ba26435ad0566442814e063"
 julia_version = "1.11.1"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "2b999f2552f1f388a814c6b8fbea143c875a86b3400e6b917681bf38c8515d88"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
+    sha256 = "05bc01f6591ce73d72336e456cef97d1cfadfdbe8bc8ac3a951d5a92da122010"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "98997105742ba77d79173850e40e657f79eff6fc"
+git-tree-sha1 = "305899ad3ed10c90abb4328ba209aad11face0c7"
 julia_version = "1.12.0"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "d493801236c7f0d8796d36d5459e9f3080073f194e11513542fe9e45d243482a"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
+    sha256 = "f4984f20ba60e1095ecd11edd996b2d39c62a4056866c3f482d68784c8c2a197"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "c96660861de3657d50dd936e31f56e1e6d46a3db"
+git-tree-sha1 = "4fcc61ee243d27efe8f0252c7c68e323b238e3dd"
 julia_version = "1.13.0"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "d23cb4102f929e18c4576b15f8b4d5ef34add7211288973107d4f9f954ffc506"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-apple-darwin-julia_version+1.13.0.tar.gz"
+    sha256 = "082303f3c14d7fbc1f18484e5318810f44c8ee7aaee3fac04af4af134d926cfc"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-apple-darwin-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "b8a3b8e3c0323fe9afdd64d26ff3062885ec75d5"
+git-tree-sha1 = "fb839d3dbc4df52456e85b369442e8b7ba5be34d"
 julia_version = "1.14.0"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "dbd919459971a5cb1e492203428c4bcc5ec362d966ef92ae2a3b7b1b36ea1790"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-apple-darwin-julia_version+1.14.0.tar.gz"
+    sha256 = "0d57bf7956ec0ec3a6b2517c5fdac6121399017f825fcf636600b2299360c6b3"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-apple-darwin-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "c7ff466c3fb4a656890acc713ae096de451472d9"
+git-tree-sha1 = "6d2b0d769fa21b81ae7f1f186b39350bafc1791a"
 julia_version = "1.15.0"
 os = "macos"
 
     [[z3.download]]
-    sha256 = "3b6baa318a065ac0715687fc8155d625ea0299485292c9d4d483ad29468d6b02"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-apple-darwin-julia_version+1.15.0.tar.gz"
+    sha256 = "f33d6cfb9b630bf3bf267477bd58c87ce0fc90ff08c979ed5f6adc3a4dea8fba"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-apple-darwin-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "38b7dd2b858c51b887db0b252e657b58f0e8988e"
+git-tree-sha1 = "15af791021c4ff078096d0c4f1bdc49ca442bde4"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "94aefe8291a57db7988d51bcbe6d023f1b0ac37c5318fc60246a52ec6779ca03"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "bc58f4e96c84215093bd1dd59d93a7d6785c180c70c4802640e861e13fd099ba"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "46ec53375bff49acae9520639d051ff85f53e522"
+git-tree-sha1 = "17f26cb0c704f6f7586e3bf9e680cd05650a3755"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "fd912ee654ed9ba38cd0152f42bd5f4329366208a329bb21e2f0003856231136"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "a6dc0b33955aab56066983cd60cddbfef936cfbda14f96da521e1db0771c7fd9"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "395884d0c768bd93745c814a58316a50c045b762"
+git-tree-sha1 = "dbd36da08831841024402e6f0417247dcdde11aa"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "777847cf603fd5a557a4a5a3e6f1cc52c97d4c404a1b50b72c9589b0b58bde54"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "0d42473e968917dc82eab4ef3959526f091ef3f2534a7bedbebc0ab4d84c7883"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "85b0fa1965ee2d6abad3f27e2433f676c17e8cd4"
+git-tree-sha1 = "c37633db7d86e59cf980bd609a5ce928120e1ebf"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "0aece564bd41d110e8015b8d80800a793a421966f7cb3be76ca4300d84c50af6"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "5059f7864445fb1b39c5c4402af32c27eef01a0a6817393e3ed70133514861ed"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "312e8fa3df7b5298157193d90048c0cbc1bf543c"
+git-tree-sha1 = "6c0a43f8f0716ceeea98ab7ca6302dc6c070914b"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "065d40d0679c227a04f5fa8e7fa6da0104e7b60b0049649115210653799b8812"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "5fb28e250ead22bd2e72902e2de4dabe879e2b9e36929e09358d92cbfda9e508"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3efa07391d42a81dfd06f65b48464cfb1b27703d"
+git-tree-sha1 = "d319e597ec2c1c5a8dc67bb70be92757f15fb1bd"
 julia_version = "1.15.0"
 libc = "glibc"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "fc04edc06b88b28429b8feb844ac5df301ff7ccf1238e45c07db48ae7322a9a2"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "e2a62e445f1951678d4335f745e9a3c903573d0504d3761472253435b334f15d"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7fd66f99877ed650e504c6d663450a4911c5383d"
+git-tree-sha1 = "27571c4b471e76da6a2daf47ec50d864f1853d91"
 julia_version = "1.10.0"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "5193a3a9f6ed5260d70e52a1dad33b33e81b68af0e8b00ac446b33aab2be9e88"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "431dbc6d9c2e51f533da016b6939e8090a7b9b1211673f4c1ec19c105e2e4d48"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5c7eca9dc21968c9a3445c0d8b7d4cc236b70812"
+git-tree-sha1 = "f191d25fc95a784ac90f110bc62bf4119437fd00"
 julia_version = "1.11.1"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "9fab8b34d9405bbd0d370dc053a6b5fa3e07c23c6fecba25d735a840fd2a36d2"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "b97390ffba5d7466f996615dc8a2912183b92de1eacd42a9239c32db776d45b5"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "960fd6d113eb4d0f5acbc99a6d684eb9d3b9706d"
+git-tree-sha1 = "622383caee09f8e3061439f6c74884274ddaa84a"
 julia_version = "1.12.0"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "ce070de016d676c75f6848c2fcd718dca48e2dac7662d4d76c378aa6e6e117bd"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "6f3b3acf9e5e3a70a577732b8b3c1ee12006a138e158ce0f0eec35b0eea44e57"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2a3dc5c34114c506777ee73de80b41011facb49b"
+git-tree-sha1 = "288b04c08bcea02ebb08cb10461717e4cfa0d060"
 julia_version = "1.13.0"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "4595b87157b5cc7753b37c34db8acfeff35a8f7ba563d81694042276b5640396"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "6c150b2886eac403b91058e980e13335294331b966cb16a9badd94638b736b1c"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "62e68d9b098a3b42727ee9a3fa9f0e0a83fd63f1"
+git-tree-sha1 = "d5f798f72f07bd96862bcc10ecb03467cc61f3af"
 julia_version = "1.14.0"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "79ff1fbed7d426e7217ba78e029ddcf5e41f8a78a677a0a895c771305cb38d07"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "0f294e64dc5c1282917baf615beafd27aaf5296ce44ffa08a6d78cae7cea2fa9"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c782a227e60be83dd9ee14015177b423b8927179"
+git-tree-sha1 = "b5e8cc7037765f2aa0a43031bdcc87b8d1ab4225"
 julia_version = "1.15.0"
 libc = "musl"
 os = "linux"
 
     [[z3.download]]
-    sha256 = "53329af3324ae17268f218c53521c7177fa2d1bb798e1c02e4b3523dc313a985"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-linux-musl-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "91f11a6abbaa16a660282322b12cf8001bb623a8eed583812ccb7c8ca63eba81"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-linux-musl-cxx11-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "8f1690fca85e9f5d9c106633c6ff961f94d6e4e8"
+git-tree-sha1 = "35b953ebb4673aad60bc9f2171db3f2b8fbd5733"
 julia_version = "1.10.0"
 os = "freebsd"
 
     [[z3.download]]
-    sha256 = "f30d8889c481e1f1ad325a95e76d443db65eab7186f74e4b90ff02791e063144"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-unknown-freebsd-julia_version+1.10.0.tar.gz"
+    sha256 = "dcf3905426ce0708ad5cf38e7b99e30226211e8e138c01e6bba4d8a8b834ee6c"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-unknown-freebsd-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "a90c06817a963e07abe1c5b7354262215c1225b1"
+git-tree-sha1 = "95fc09a68d43d04f7a17d90f805883f2170d5815"
 julia_version = "1.11.1"
 os = "freebsd"
 
     [[z3.download]]
-    sha256 = "265a9edcb93b4553699ce2a0a4f80a2625b9726a55eb55e6548290249eb109e1"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-unknown-freebsd-julia_version+1.11.1.tar.gz"
+    sha256 = "860a886e11216db0ae5eacee124554b89878d00813ca60b12845dd5105cbfc1a"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-unknown-freebsd-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "d3a51ab4a125eb3e191ab5b257b187b94c30f8e0"
+git-tree-sha1 = "a17e255986eac12317158570299cf6916e2dfa1e"
 julia_version = "1.12.0"
 os = "freebsd"
 
     [[z3.download]]
-    sha256 = "0995173fc5f7283371c89697b4cd8a7ad0ad74a1e11aa4d0f788f8941e04d481"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-unknown-freebsd-julia_version+1.12.0.tar.gz"
+    sha256 = "1f7b1d01ee4fccd28a82a8e1640f985c6b767cfadca77b911885a017239fb0d2"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-unknown-freebsd-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "d357ac44f6e9c9dd2b7f2fc0c6b6a4390cee9b3d"
+git-tree-sha1 = "def9c3a4c3333332678cae51b15bd4f52befb382"
 julia_version = "1.13.0"
 os = "freebsd"
 
     [[z3.download]]
-    sha256 = "fde435ce4f005815646b8360f0d9498b08d53cf88fcca15be2424d2807f95bdf"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-unknown-freebsd-julia_version+1.13.0.tar.gz"
+    sha256 = "8fd24ba10c9841bb893fc0fa2f50ebff72bebcbd83692e2c9e9083a728b10d53"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-unknown-freebsd-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "ea7393e5ee8bf648f37c5a96a5f5ad66606d8011"
+git-tree-sha1 = "799968dd383d8099b62eb453cd252cfa4dcc6ec4"
 julia_version = "1.14.0"
 os = "freebsd"
 
     [[z3.download]]
-    sha256 = "ce6ccc2364546928b7f9c7f9a8edbb5725223e42235a0725e082f220fba0dcf6"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-unknown-freebsd-julia_version+1.14.0.tar.gz"
+    sha256 = "8d14cb69436d4f7cd1b1cf8004542933ecef810c6255ea0a7965f8a7648e5953"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-unknown-freebsd-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "x86_64"
-git-tree-sha1 = "69d17e7b8af3bc756baf4e265f36a98eed66afef"
+git-tree-sha1 = "adc48d12ffa5eeb939f2bae3ce7a3e0cc532d5fb"
 julia_version = "1.15.0"
 os = "freebsd"
 
     [[z3.download]]
-    sha256 = "a90fd9874add188a9a5b7709d6e502c75547810daae22682414c3534c217331a"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-unknown-freebsd-julia_version+1.15.0.tar.gz"
+    sha256 = "0cdacf042fc73680c060973c9ec19bf4897366aa954a0733167e99e8a4a4b2ff"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-unknown-freebsd-julia_version+1.15.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c1fac2387a5eaea51e3f4bac79a4c55df8b8868e"
+git-tree-sha1 = "0ec54cf3531d93c0a997d6c3c9537d6fa89758f2"
 julia_version = "1.10.0"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "792f3fc41305f6656335b5edf8919878ba68dcbeadb78232bddb3c2980ac6ad5"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "ba5894311db236dd741b88539632db8ce42d19fa88beedd89601ddd8cd4f91ac"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.10.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "983291ea84c350468db910840591ff59ca40d4b9"
+git-tree-sha1 = "89a7ff487ac14a8895bad0563c39f0cf773e6506"
 julia_version = "1.11.1"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "9da0c78f377093d3c39ca0a610f36d6855f37147429158c7468ac537303940c0"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "036fb0d708cb07f31e12faf36d18edc9c4b49a930e980a84c0dbbc7bd84ac996"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.11.1.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "377ce4cb2fb9d69c8f6bf2495ea6741e533e1716"
+git-tree-sha1 = "9470bb5a0cd96ff5abf8fb92883b89f43d20daee"
 julia_version = "1.12.0"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "f889fede47a7a40a39a5e6e71f6bb240df1a294eaee04b33361ba713f001be6d"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "961d461be9a1ba8f1995c61e3a563d33a906dc036e1d61d8349bc989c60bd0c1"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "afa59613b6287852afb8243eb905ee43a4144bb1"
+git-tree-sha1 = "bf09672fa34d4ea4154ba94e1c28ccb39e44b042"
 julia_version = "1.13.0"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "7ff26d7c55fcb951c152e0638902629ce9a413fc7d394359d8315d95ee282506"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "99dca847a66a64bdb8e0ff01133c3a745924085a7f0f2d08fe03ab17156457f1"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.13.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "cc84cd99a7337aefcf0616a58fa885c366e02275"
+git-tree-sha1 = "211725db644bd34cee8ebb751160ebb1501b5d0a"
 julia_version = "1.14.0"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "ec04875ac0b6f9de1ce8c1708d329699b71767722b3b8417ca9b5e93fe599955"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "a66a007e0a0c2df90402600eff65bcbb6be143ebffa5105e1a46be08d5921d7c"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.14.0.tar.gz"
 [[z3]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "832b3e5cccfa92a4b9bbc4f45c6069fd8b00bb8f"
+git-tree-sha1 = "86732ee3a9a303ffa2b70cbd0aaf8fc19a31b518"
 julia_version = "1.15.0"
 os = "windows"
 
     [[z3.download]]
-    sha256 = "f8d6cfe5f3c9be061a2c8b6bb921b1bcfc122b2a8242a1b48c3344abcd63efe9"
-    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.4.2+0/z3.v5.4.2.x86_64-w64-mingw32-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "d08ee8d0e4feffe4018c0404f93d9cca24fe2eebede9599628541226d4b80d89"
+    url = "https://github.com/JuliaBinaryWrappers/z3_jll.jl/releases/download/z3-v5.5.0+0/z3.v5.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.15.0.tar.gz"
